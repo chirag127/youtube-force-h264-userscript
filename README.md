@@ -1,3 +1,5 @@
+> Maintained in [chirag127/youtube-force-h264-userscript](https://github.com/chirag127/youtube-force-h264-userscript). [Install](https://raw.githubusercontent.com/chirag127/youtube-force-h264-userscript/main/youtube-force-h264.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # 🎞️ YouTube Force H.264
 
 Forces YouTube to play videos in **H.264 (AVC)** instead of VP9 / AV1 — no extension, no server, no GPU required. Ideal for virtual machines and headless systems that only have software video decoding.
@@ -12,7 +14,7 @@ H.264 is universally supported and decodes fine in software on the CPU. This scr
 
 First read the shared **[userscript install guide](https://github.com/chirag127/userscript-install-guide)** (how to set up ScriptCat / Tampermonkey). Then click:
 
-**[Install youtube-force-h264-userscript.user.js](https://github.com/chirag127/youtube-force-h264-userscript/raw/main/youtube-force-h264-userscript.user.js)**
+**[Install youtube-force-h264.user.js](https://raw.githubusercontent.com/chirag127/youtube-force-h264-userscript/main/youtube-force-h264.user.js)**
 
 ## How it works
 
@@ -42,17 +44,3 @@ With those hidden, YouTube's adaptive-format picker falls back to `avc1` (H.264)
 ## License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/youtube-force-h264-userscript.md`](../../../../../docs/okf/scripts/youtube-force-h264-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.

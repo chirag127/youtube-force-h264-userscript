@@ -36,6 +36,30 @@ With those hidden, YouTube's adaptive-format picker falls back to `avc1` (H.264)
 3. Play a video, right-click the player → **Stats for nerds**.
 4. The `codecs:` line should read `avc1.42E01E` / `mp4a.40.2` (H.264), **not** `vp09` or `av01`.
 
+## Run and test
+
+There is no build step and there are no dependencies. Check syntax locally:
+
+```sh
+node --check youtube-force-h264.user.js
+```
+
+No output and exit code 0 means the syntax is valid. This does not test live behavior. To test behavior, install the script, open YouTube, and follow "Verify it's working" above.
+
+## Configuration
+
+There are no settings. The blocked codecs are set by the `BLOCKED` regex in the script: `vp<digit>`, `av01`, `av1`, `opus`. Edit it and bump `@version` to change behavior.
+
+## Project layout
+
+| Path | Purpose |
+|------|---------|
+| `youtube-force-h264.user.js` | The userscript (the product). |
+| `youtube-force-h264-userscript.user.js` | Byte-identical copy of the same script. |
+| `AGENTS.md` | Agent instructions for this repo. |
+| `okf/` | Durable knowledge notes (OKF v0.3). |
+| `LICENSE` | MIT license. |
+
 ## Limitations
 
 - YouTube may experiment with new codec-detection surfaces. If a future update starts serving VP9/AV1 again, open an issue and the script can be updated.

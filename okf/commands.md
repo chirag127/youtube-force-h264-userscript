@@ -21,7 +21,7 @@ Healthy output: nothing, exit code 0. Verified 2026-12-07. Checks syntax only.
 cmp youtube-force-h264.user.js youtube-force-h264-userscript.user.js
 ```
 
-Healthy output: nothing, exit code 0. Verified 2026-12-07.
+Healthy output: nothing, exit code 0. Verified 2026-12-10. The second file is an update alias and must stay identical.
 
 ## Live check (manual)
 

@@ -20,6 +20,7 @@ Allowed codecs: avc1 (H.264), mp4a (AAC).
 - Broad `@match https://www.youtube.com/*` — intentional; this is a general YouTube codec tool.
 - No hotkeys, no UI panel — silent background patch.
 - If YouTube changes its codec-detection surface, add it here and bump `@version`.
+- `youtube-force-h264-userscript.user.js` is an update alias for installs made before 2026-12-04. Keep it byte-identical to the main file and never delete it. Check with `cmp youtube-force-h264.user.js youtube-force-h264-userscript.user.js`.
 
 ## Install docs
 

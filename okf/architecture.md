@@ -16,4 +16,4 @@ The script is one IIFE in `youtube-force-h264.user.js`. It runs at `document-sta
 - `apply()` logs `[yt-force-h264] patched N codec-surface(s) — YouTube will now prefer H.264.`
 - Patch failures are logged with `console.warn` and skipped.
 
-`youtube-force-h264-userscript.user.js` is a byte-identical copy (checked with `cmp` on 2026-12-07). [GUESS] It is kept for the older file name.
+`youtube-force-h264-userscript.user.js` is a byte-identical update alias (checked with `cmp` on 2026-12-10). Until commit `92ca99f` (2026-12-04) it was the only script file, and its `@updateURL` pointed at itself. Installs from that time still poll that path. Both copies now point `@downloadURL` and `@updateURL` at `youtube-force-h264.user.js`, so an old install moves to the new name on its next update after a `@version` bump. The catalog (`docs/script-repositories.json` in the userscripts umbrella) installs `youtube-force-h264.user.js`.

@@ -55,7 +55,7 @@ There are no settings. The blocked codecs are set by the `BLOCKED` regex in the 
 | Path | Purpose |
 |------|---------|
 | `youtube-force-h264.user.js` | The userscript (the product). |
-| `youtube-force-h264-userscript.user.js` | Byte-identical copy of the same script. |
+| `youtube-force-h264-userscript.user.js` | Update alias. Installs made before 2026-12-04 still fetch this old file name. Keep it byte-identical to `youtube-force-h264.user.js`; do not delete it. New installs use `youtube-force-h264.user.js`. |
 | `AGENTS.md` | Agent instructions for this repo. |
 | `okf/` | Durable knowledge notes (OKF v0.3). |
 | `LICENSE` | MIT license. |
